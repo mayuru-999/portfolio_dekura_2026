@@ -11,6 +11,6 @@ public class Pointer : MonoBehaviour
         if (c.rigidbody == null) return;
 
         ContactPoint contact = c.GetContact(0);
-        Player.AddPointer.AddPoint(baseScore, contact.point);
+        Player.Pointer.AddPoint(baseScore, contact.point);
     }
 }
